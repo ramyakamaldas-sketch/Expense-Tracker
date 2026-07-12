@@ -193,7 +193,7 @@ const Sidebar = ({ user, isCollapsed, setIscollapsed }) => {
                 sidebarStyles.footerLink.base,
                 isCollapsed && sidebarStyles.footerLink.collapsed,
               )}
-              to="https://www.instagram.com/_aniket___roy_"
+              to="https://www.instagram.com/immortal2938?igsh=Y3F3d2htNXpjc256"
             >
               <HelpCircle size={20} className="text-gray-500" />
               {!isCollapsed && <span>Support</span>}
